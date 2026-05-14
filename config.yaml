@@ -1,0 +1,4 @@
+harbor:
+  base_url: "https://harbor.gwm.cn"
+  username: "GW00305754"
+  password: "*"
